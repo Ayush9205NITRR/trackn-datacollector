@@ -1,69 +1,58 @@
 [
  {
-  "startupName": "Data Security Startup Matters.AI",
-  "amountUsd": 13800000,
-  "amountOriginal": "\u20b9115 Cr",
-  "roundType": "pre-series a",
+  "startupName": "Ripik.ai",
+  "amountUsd": 14000000,
+  "amountOriginal": "$14 Mn",
+  "roundType": "series b",
   "investors": [],
-  "sector": "Spot News",
-  "date": "Mon, 23 Nov 2026 11:11:38 +0000",
-  "title": "Data Security Startup Matters.AI Nets \u20b9115 Cr From Tanglin Venture Partners, Others",
-  "sourceUrl": "https://inc42.com/buzz/data-security-startup-matters-ai-nets-%e2%82%b9115-cr-from-tanglin-venture-partners-others/",
+  "sector": null,
+  "date": "Mon, 30 Nov 2026 09:24:12 +0000",
+  "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+  "sourceUrl": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
   "source": "Inc42",
-  "scraped_at": "2026-11-23T12:35:27Z"
+  "scraped_at": "2026-11-30T13:37:26Z"
  },
  {
-  "startupName": "Zavya",
-  "amountUsd": 2712000,
-  "amountOriginal": "\u20b922.6 Cr",
-  "roundType": "pre-series a",
+  "startupName": "CoinDCX Cofounder\u2019s Astrobase",
+  "amountUsd": 75000000,
+  "amountOriginal": "$75 Mn",
+  "roundType": "series a",
+  "investors": [],
+  "sector": null,
+  "date": "Mon, 30 Nov 2026 04:13:48 +0000",
+  "title": "CoinDCX Cofounder\u2019s Astrobase Raises $75 Mn To Build Reusable Rockets",
+  "sourceUrl": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+  "source": "Inc42",
+  "scraped_at": "2026-11-30T13:37:26Z"
+ },
+ {
+  "startupName": "Astrobase Space Technologies",
+  "amountUsd": 75000000,
+  "amountOriginal": "$75 M",
+  "roundType": "series a",
   "investors": [
-   "Daksham Growth"
+   "Peak XV Astrobase"
   ],
   "sector": null,
-  "date": "Mon, 23 Nov 2026 11:04:56 +0000",
-  "title": "Zavya Nets \u20b922.6 Cr To Scale Everyday Silver Jewellery Biz",
-  "sourceUrl": "https://inc42.com/buzz/zavya-nets-%e2%82%b922-6-cr-to-scale-everyday-silver-jewellery-biz/",
-  "source": "Inc42",
-  "scraped_at": "2026-11-23T12:35:27Z"
- },
- {
-  "startupName": "Swish FY26: Revenue Surges",
-  "amountUsd": 6000000,
-  "amountOriginal": "\u20b950 Cr",
-  "roundType": null,
-  "investors": [],
-  "sector": "What The Financials",
-  "date": "Sat, 21 Nov 2026 16:15:56 +0000",
-  "title": "Swish FY26: Revenue Surges Close To \u20b950 Cr While Loss Widens To \u20b991 Cr",
-  "sourceUrl": "https://inc42.com/buzz/swish-fy26-revenue-surges-close-to-%e2%82%b950-cr-while-loss-widens-to-%e2%82%b991-cr/",
-  "source": "Inc42",
-  "scraped_at": "2026-11-23T12:35:27Z"
- },
- {
-  "startupName": "VC funding rebounds as startups",
-  "amountUsd": 255000000,
-  "amountOriginal": "$255 M",
-  "roundType": null,
-  "investors": [],
-  "sector": null,
-  "date": "Mon, 23 Nov 2026 02:00:00 GMT",
-  "title": "VC funding rebounds as startups raise $255M; Women founders driving social change",
-  "sourceUrl": "https://yourstory.com/2026/11/vc-funding-rebounds-women-founders-social-change",
+  "date": "Mon, 30 Nov 2026 05:06:28 GMT",
+  "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+  "sourceUrl": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
   "source": "YourStory",
-  "scraped_at": "2026-11-23T12:36:41Z"
+  "scraped_at": "2026-11-30T13:38:39Z"
  },
  {
-  "startupName": "Enterprise data security startup Matters.AI",
-  "amountUsd": 13800000,
-  "amountOriginal": "\u20b9115 Cr",
-  "roundType": "pre-series a",
-  "investors": [],
+  "startupName": "Physical AI startup Ripik.ai",
+  "amountUsd": 14000000,
+  "amountOriginal": "$14 M",
+  "roundType": null,
+  "investors": [
+   "Gaja Capital Ripik.ai"
+  ],
   "sector": null,
-  "date": "Mon, 23 Nov 2026 10:58:53 GMT",
-  "title": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
-  "sourceUrl": "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round",
+  "date": "Mon, 30 Nov 2026 07:09:46 GMT",
+  "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+  "sourceUrl": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
   "source": "YourStory",
-  "scraped_at": "2026-11-23T12:36:41Z"
+  "scraped_at": "2026-11-30T13:38:39Z"
  }
 ]

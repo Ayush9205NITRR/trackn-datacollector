@@ -1,4 +1,11 @@
 {
+ "20stake": {
+  "company": "20% stake",
+  "url": "",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
  "acevector": {
   "company": "AceVector",
   "url": "https://www.linkedin.com/company/acevector",
@@ -12,6 +19,20 @@
   "employee_band": "",
   "via": "google",
   "checked": "2026-11-09"
+ },
+ "astrobase": {
+  "company": "Astrobase",
+  "url": "https://www.linkedin.com/company/astrobase-space-technologies",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
+ "astrobasespace": {
+  "company": "Astrobase Space",
+  "url": "https://www.linkedin.com/company/astrobase-space-technologies",
+  "employee_band": "51-200",
+  "via": "google",
+  "checked": "2026-11-30"
  },
  "avenuesaiq2": {
   "company": "AvenuesAI Q2",
@@ -27,6 +48,13 @@
   "via": "google",
   "checked": "2026-11-02"
  },
+ "bloom": {
+  "company": "Bloom",
+  "url": "https://www.linkedin.com/company/wearebloomindia",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
  "bobabhai": {
   "company": "Boba Bhai",
   "url": "https://www.linkedin.com/company/boba-bhaii",
@@ -40,6 +68,13 @@
   "employee_band": "",
   "via": "google",
   "checked": "2026-11-09"
+ },
+ "coindcxcofoundersastrobase": {
+  "company": "CoinDCX Cofounder\u2019s Astrobase",
+  "url": "",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
  },
  "curebay": {
   "company": "CureBay",
@@ -83,12 +118,33 @@
   "via": "google",
   "checked": "2026-11-23"
  },
+ "finnable": {
+  "company": "Finnable",
+  "url": "https://www.linkedin.com/company/finnable-credit-pvt-ltd",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
+ "firstcrybackedswara": {
+  "company": "FirstCry-backed Swara",
+  "url": "",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
  "giva": {
   "company": "GIVA",
   "url": "https://www.linkedin.com/company/giva-co",
   "employee_band": "",
   "via": "google",
   "checked": "2026-11-09"
+ },
+ "greenaero": {
+  "company": "Green Aero",
+  "url": "https://www.linkedin.com/company/greenaero",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
  },
  "greenjoules": {
   "company": "Greenjoules",
@@ -188,6 +244,13 @@
   "via": "google",
   "checked": "2026-11-09"
  },
+ "ripikai": {
+  "company": "Ripik.ai",
+  "url": "https://www.linkedin.com/company/ripik-ai",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
+ },
  "rotoris": {
   "company": "Rotoris",
   "url": "https://www.linkedin.com/company/rotoris",
@@ -257,6 +320,13 @@
   "employee_band": "",
   "via": "google",
   "checked": "2026-11-23"
+ },
+ "wefastindiaassets": {
+  "company": "WeFast India assets",
+  "url": "",
+  "employee_band": "",
+  "via": "google",
+  "checked": "2026-11-30"
  },
  "zetwerk": {
   "company": "Zetwerk",
